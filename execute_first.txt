@@ -1,0 +1,7 @@
+#activate env
+source venv_hls4ml/bin/activate
+#jupyter
+jupyter notebook --no-browser
+
+Pour installer qkerasv3
+(venv_hls4ml) pip install git+https://github.com/fastmachinelearning/qkerasV3.git
