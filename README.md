@@ -1,5 +1,5 @@
 **#activate env**
-source venv\_hls4ml/bin/activate
+source notebook/.venv/bin/activate
 
 
 
